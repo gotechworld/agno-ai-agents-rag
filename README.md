@@ -159,11 +159,11 @@ uv run python team_agent.py
 
 #### How It Works
 
-`ThaiChef`: Recipe guru, pulling from the PDF via LanceDB with OpenAIEmbedder for precise embeddings.
++ `ThaiChef`: Recipe guru, pulling from the PDF via LanceDB with OpenAIEmbedder for precise embeddings.
 
-`WebResearcher`: Web sleuth, digging up cultural context with DuckDuckGo.
++ `WebResearcher`: Web sleuth, digging up cultural context with DuckDuckGo.
 
-`team`: The maestro, coordinating both agents and weaving their answers together. 
++ `team`: The maestro, coordinating both agents and weaving their answers together. 
 SQLite storage keeps the team’s memory sharp across sessions.
 
 __Output__: You’ll get a recipe and a story—like, “This soup’s a Thai staple, tied to ancient herbal traditions!”
