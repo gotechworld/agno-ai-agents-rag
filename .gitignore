@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.env
+
+# Virtual environments
+.venv/
+
+# Ignore IDE and editor settings
+.idea/
+.vscode/
+.vscode-test/
+.history/
+*.code-workspace
+
+# Ignore Codacy and related files
+.codacy/
+.github/instructions/codacy.instructions.md
+
+# Ignore temporary files and logs
+*.log
+tmp/
+*.tmp
+*.swp
+.DS_Store
+
+# Ignore OS-specific files
+Thumbs.db
+Desktop.ini
+
+# Ignore other unnecessary files
+*.bak
+*.orig
+*.rej

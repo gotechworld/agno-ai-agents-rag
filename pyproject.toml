@@ -1,0 +1,21 @@
+[project]
+name = "agno-adventure"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "agno>=1.8.1",
+    "ddgs>=9.5.5",
+    "duckduckgo-search>=8.1.1",
+    "lancedb>=0.25.0",
+    "openai>=1.106.1",
+    "pandas>=2.3.2",
+    "psycopg-binary>=3.2.9",
+    "pypdf>=6.0.0",
+    "python-dotenv>=1.1.1",
+    "rich>=14.1.0",
+    "sqlalchemy>=2.0.43",
+    "tantivy>=0.24.0",
+    "typer>=0.17.3",
+]
